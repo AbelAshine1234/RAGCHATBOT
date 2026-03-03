@@ -1,0 +1,9 @@
+flask
+flask-cors
+flasgger
+python-dotenv
+groq
+pypdf
+chromadb
+sentence-transformers
+torch

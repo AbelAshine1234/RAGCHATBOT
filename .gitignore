@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# Python 
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Local Database & Sessions (User specific)
+chroma_db/
+sessions/
+uploads/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# IDE files
+.vscode/
+
+# Static data (if any)
+tmp/
